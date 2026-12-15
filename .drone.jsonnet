@@ -5,7 +5,7 @@ local nginx = '1.30.7';
 local mariadb = '10.5.16-alpine';
 local golang = '1.25';
 local debian = 'bookworm-slim';
-local platform = '26.12.01';
+local platform = '26.12.02';
 local platform_image(distro) = 'syncloud/platform-' + distro + ':' + platform;
 local snapd_hold = "mkdir -p /etc/systemd/system/snapd.service.d && printf '[Service]\\nExecStartPost=/bin/sh -c \"/usr/bin/snap set system refresh.hold=2099-01-01T00:00:00Z\"\\n' > /etc/systemd/system/snapd.service.d/disable-refresh.conf && exec /sbin/init";
 local playwright = 'mcr.microsoft.com/playwright:v1.59.1-jammy';
